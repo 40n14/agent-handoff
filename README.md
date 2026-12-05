@@ -97,6 +97,8 @@ For an AI that does not support skills: put the folder anywhere and tell it "Rea
 
 Requires Python 3.8 or above. No other dependencies.
 
+DeepSeek Harness users can also install the skill as a plugin: [dsh-agent-handoff](https://github.com/40n14/dsh-agent-handoff).
+
 ## Usage
 
 Tell your AI "Hand this job to so-and-so" or "Have another AI review this" and it will follow `SKILL.md`.

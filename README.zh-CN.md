@@ -95,6 +95,8 @@ git clone https://github.com/40n14/agent-handoff
 
 需要 Python 3.8 以上，不用装别的东西。
 
+DeepSeek Harness 用户也可以把它当插件装：[dsh-agent-handoff](https://github.com/40n14/dsh-agent-handoff)。
+
 ## 用法
 
 跟你的 AI 说「把这件事派给某某做」「让另一个 AI 检查一下」就行。它会照 `SKILL.md` 走。
